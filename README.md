@@ -8,16 +8,11 @@
 
 ```sh
 $ whoami
-security analyst by day. venture builder by nature.
+builder.
 
 $ now
-→ VNTA     — venture studio. culture, creation, execution.
-→ houses   — property, structure, long game.
+VNTA
 
-$ find . -name "contact"
+$ contact
 vnta.xyz
 ```
-
-<div align="center">
-  <sub><img src="https://komarev.com/ghpvc/?username=arzt-ren&label=views&color=39d353&style=flat" /></sub>
-</div>
