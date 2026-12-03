@@ -19,5 +19,5 @@ vnta.xyz
 ```
 
 <div align="center">
-  <sub><img src="https://komarev.com/ghpvc/?username=renatogusani&label=views&color=39d353&style=flat" /></sub>
+  <sub><img src="https://komarev.com/ghpvc/?username=arzt-ren&label=views&color=39d353&style=flat" /></sub>
 </div>
